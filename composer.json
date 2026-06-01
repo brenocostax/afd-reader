@@ -1,0 +1,46 @@
+{
+    "name": "lugsoft/afd-reader",
+    "type": "library",
+    "description": "Biblioteca PHP para leitura e interpretação de arquivos AFD de registro eletrônico de ponto, conforme Portaria 671.",
+    "license": "MIT",
+    "homepage": "https://github.com/brenocostax/afd-reader",
+    "keywords": [
+        "afd",
+        "portaria 671",
+        "rep",
+        "ponto",
+        "registro de ponto",
+        "arquivo afd",
+        "php"
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lugsoft\\AfdReader\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Breno Costa",
+            "homepage": "https://github.com/brenocostax"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }
+}
